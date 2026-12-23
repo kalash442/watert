@@ -1,0 +1,13 @@
+damage: 25.0          # 2 = одно сердце
+distance: 10
+width: 8
+knockback: 1.6
+slow-seconds: 4
+slow-level: 2
+cooldown-seconds: 5
+
+# Водяная тюрьма (Shift + ПКМ)
+bubble-range: 20.0
+bubble-duration-seconds: 6
+bubble-lift: 6.0
+bubble-cooldown-seconds: 45
